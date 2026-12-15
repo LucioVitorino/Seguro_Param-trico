@@ -20,7 +20,7 @@ class PrecipitationObservation(BaseModel):
     value: float = Field(ge=0)
     unit: Literal["mm"] = "mm"
 
-    data_origin: Literal["observed", "simulated"]
+    data_origin: Literal["observed","reanalysis", "simulated"]
 
     source_record_id: str = Field(min_length=1, max_length=150)
 
